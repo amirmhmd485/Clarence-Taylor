@@ -1,0 +1,248 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Metrophobic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+:root{
+    --orangeColor : #bd5d38;
+    --orangeBorderColor : #974a2d;
+    --darkColor : #495057;
+    --paragraphColor:gray;
+    --Largepadding : 60px;
+    --smallpadding : 15px;
+}
+/* Start aside */
+aside{
+    width: 270px ;
+    background-color: var(--orangeColor);
+    height: 100vh;
+}
+aside .image a img{    
+    border: 10px solid var(--orangeBorderColor);
+}
+aside .content ul a{
+    text-transform: capitalize;
+    letter-spacing:  1px;
+    font-weight: 600;
+    font-size: 18px;
+    color: white;
+}
+/* End aside */
+/* start header */
+header nav{
+    background-color: var(--orangeColor);
+}
+header nav .navbar-brand{
+    color: white;
+}
+header nav button.navbar-toggler{
+    border-color:white;
+}
+header nav button.navbar-toggler:focus{
+    border: none;
+    box-shadow: 0 0 0 3px whitesmoke;
+}
+header nav button i{
+    color: white;
+}
+header ul li:hover{
+    background-color: var(--orangeBorderColor);
+    color: var(--darkColor);
+}
+header nav.navbar .collapse ul li a{
+    color: white;
+}
+/* end header */
+/* start about */
+.page_content .about{
+    height: 100vh;
+    padding: var(--Largepadding);
+    border-bottom:1px solid var(--darkColor);
+}
+.page_content .header h1{
+    color: var(--darkColor);
+    font-size: 80px;
+    font-family: "Saira Extra Condensed", sans-serif;
+    font-weight: 800;
+    text-transform: capitalize;
+}
+.page_content .header p{
+    color: var(--darkColor);
+    font-size: 20px;
+
+}
+.page_content .header p a{
+    color: var(--orangeColor);
+    font-weight: 800;
+    font-size: 25px;
+}
+.page_content .header h1 span{
+    color: var(--orangeColor);
+    padding-left: var(--smallpadding);
+}
+.page_content .about .text{
+    width: 80%;
+}
+.page_content .about .text p{
+    color: var(--darkColor);
+    line-height: 1.6;
+    font-size: 19px;
+}
+.page_content .about .fonts i{
+    background-color: var(--darkColor);
+    padding:var(--smallpadding);
+    border-radius: 50%;
+}
+/* end about */
+/* default Header */
+.header h1{
+    color: var(--darkColor);
+    font-size: 60px;
+    font-weight: 800;
+}
+/* end default Header */
+/* start Experince  and Education*/
+.Experience , .Education{
+    padding: var(--Largepadding);
+    border-bottom: 1px solid var(--darkColor);
+}
+.Education{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.Ex_content .header_box .text h2{
+    font-weight: 800;
+    font-size: 40px;
+    letter-spacing: -3px;
+    word-spacing: 1px;
+}
+.Ex_content .header_box .text p{
+    color: var(--paragraphColor);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+.Ex_content .box{
+    width: 80%;
+}
+.Ex_content .content_box{
+    width: 80%;
+} 
+.Ex_content .content_box p{
+    color:var(--paragraphColor);
+    line-height: 1.6;
+}
+.Ex_content .header_box span{
+    color: var(--orangeColor);
+}
+/* end Experince and Education */
+/* start Skills */
+.skills{
+    padding: var(--Largepadding);
+    height: 100vh;
+    border-bottom: 1px solid var(--darkColor) ;
+}
+.skills .skills_content p{
+    color: var(--paragraphColor);
+    font-size: 20px;
+}
+.skills .skills_content .fonts i{
+    color: var(--paragraphColor);
+}
+.skills .skills_content .jobs .con i{
+    color: var(--paragraphColor);
+}
+.skills .skills_content .jobs .con span{
+    color: var(--paragraphColor);
+}
+/* end Skills */
+/* start Intersts */
+.Intersts{
+    padding: var(--Largepadding);
+    height: 100vh;
+    border-bottom: 1px solid var(--darkColor);
+}
+.Intersts .intersts_content p{
+    width: 70%;
+    color: var(--paragraphColor);
+}
+/* end Intersts */
+/* start Award */
+.awards{
+    padding: var(--Largepadding);
+    height: 100vh;
+}
+.awards .awards_content i{
+    color: gold;
+}
+.awards .awards_content span{
+    color: var(--paragraphColor);
+}
+/* end Award */
+/* satrt media Querys */
+@media(min-width :1200px ){
+    body{
+        display: flex;
+    }
+    .page_content{
+        width: calc(100% - 270px);
+    }
+}
+@media(max-width:768px){
+    .page_content .header h1{
+        font-size: 60px;
+    }
+    .page_content .about{
+        padding: 50px 10px;
+    }
+    .page_content .about .header{
+        align-items: center;
+    }
+    .page_content .about .header h1 + p{
+        text-align: center;
+    }
+    .page_content .about .text{
+        width:100%;
+        text-align: center;
+    }
+    .page_content .about .fonts{
+        justify-content: center;
+    }
+    .Experience , .Education, .skills, .Intersts , .awards{
+        padding: var(--smallpadding);
+    }
+    .Education,.skills{
+        height: fit-content;
+    }
+    .Ex_content .box .header_box{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap:10px;
+    }
+    .Ex_content .box{
+        width: 100%;
+    }
+    .Ex_content .content_box{
+        width: 100%;
+    }
+    .skills .skills_content .fonts{
+        flex-wrap: wrap;
+    }
+    .Intersts .intersts_content p{
+        width: 100%;
+    }
+    .awards .header h1{
+        font-size: 40px;
+    }
+}
+/*end media Querys */   
